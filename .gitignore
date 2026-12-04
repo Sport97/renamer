@@ -1,4 +1,5 @@
 example/sandbox
-node_modules
+node_modules/
+tmp/
 *.env
 .vscode
