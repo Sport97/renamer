@@ -31,7 +31,7 @@
     "batch"
   ],
   "scripts": {
-    "test": "75lb-nature test-runner test/*.js test/internals/*.js"
+    "test": "node test-runner.js"
   },
   "dependencies": {
     "array-back": "^6.2.3",
@@ -48,7 +48,9 @@
     "typical": "^7.3.0"
   },
   "devDependencies": {
+    "@75lb/nature": "^0.1.11",
     "mkdirp2": "^1.0.5",
+    "renamer": "^5.0.3",
     "renamer-case": "^2.0.2"
   },
   "peerDependencies": {
